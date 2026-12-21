@@ -1,0 +1,12 @@
+{
+  "name": "agent-resources",
+  "owner": { "name": "codeandcats" },
+  "metadata": { "description": "Benji's agent resources." },
+  "plugins": [
+    {
+      "name": "faster-tools",
+      "source": "./plugins/faster-tools",
+      "description": "Nudges your agent to speed up slow commands it keeps re-running."
+    }
+  ]
+}
