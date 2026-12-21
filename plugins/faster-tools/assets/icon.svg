@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <title>Faster Tools</title>
+  <rect width="64" height="64" rx="14" fill="#2C2C2C"/>
+  <g stroke="#EF9F27" stroke-width="4" stroke-linecap="round" fill="none">
+    <circle cx="32" cy="36" r="18"/>
+    <path d="M28 12h8M32 12v6M47 21l3-3"/>
+  </g>
+  <path d="M34 23 L25 38 H31 L28 49 L39 33 H33 L36 23 Z" fill="#fff"/>
+</svg>

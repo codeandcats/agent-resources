@@ -1,0 +1,17 @@
+{
+  "name": "faster-tools",
+  "version": "0.1.0",
+  "description": "Nudges your agent to speed up slow commands it keeps re-running.",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "codeandcats"
+  },
+  "homepage": "https://github.com/codeandcats/agent-resources/tree/main/plugins/faster-tools",
+  "repository": "https://github.com/codeandcats/agent-resources",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "performance",
+    "productivity"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "agent-resources",
+  "owner": { "name": "codeandcats" },
+  "metadata": { "description": "A collection of AI skills and Claude Code plugins." },
+  "plugins": [
+    {
+      "name": "faster-tools",
+      "source": "./plugins/faster-tools",
+      "description": "Nudges your agent to speed up slow commands it keeps re-running."
+    }
+  ]
+}
